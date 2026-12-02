@@ -3,9 +3,6 @@
  * Traccia: data una matrice di caratteri 5x5, cercare le parole
  * "ricci" e "cielo" e riportare l'indice della riga che contiene
  * ciascuna parola. Se assente, stampare "password errata".
- * Le slide mostrano il confronto con notazione a puntatore;
- * qui si confronta anche la notazione standard.
- * Si considera una parola di esattamente cinque caratteri per riga.
  */
 #include <stdio.h>                         // Stampa dei risultati
 #define N 5                                // Righe e colonne della matrice

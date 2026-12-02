@@ -1,5 +1,5 @@
 /*
- * ESERCIZIO 1 - SOMMA DEGLI ELEMENTI DI UNA MATRICE (pagine 2-4)
+ * ESERCIZIO 1 - SOMMA DEGLI ELEMENTI DI UNA MATRICE
  * Traccia: calcolare la somma degli elementi di una matrice 2D con
  * due funzioni distinte, una con accesso standard a[i][j] e una
  * con notazione a puntatore. Confrontare i risultati.
