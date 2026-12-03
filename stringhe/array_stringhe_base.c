@@ -128,7 +128,7 @@ int main(void) {                                                // Inizio del pr
 // ================================================================
 
 int conta_char(const char s[], char c) {                        // Riceve una stringa e un carattere da cercare
-
+                                                                // Array per contare le occorrenze di ogni carattere
     int cont = 0;                                               // Inizializza il contatore delle occorrenze
 
     for (int i = 0; s[i] != '\0'; i++) {                         // Scorre la stringa fino al terminatore
@@ -149,7 +149,7 @@ int conta_char(const char s[], char c) {                        // Riceve una st
 void punteggio(char parole[][MAXL], int n,
                const char chiave[], int m, int out[]) {         // Riceve parole, chiave, dimensioni e vettore di output
 
-    for (int i = 0; i < n; i++) {                                // Scorre le n parole dell'array
+    for (int i = 0; i < n; i++) {                               // Scorre le n parole dell'array
 
         out[i] = 0;                                             // Azzera il conteggio della parola corrente
 
@@ -158,13 +158,13 @@ void punteggio(char parole[][MAXL], int n,
             out[i] += conta_char(parole[i], chiave[j]);          // Conta le occorrenze della chiave j nella parola i
         }                                                       // Fine ciclo sui caratteri chiave
 
-    }                                                           // Fine ciclo sulle parole
+    }                                                          // Fine ciclo sulle parole
 }                                                               // Fine funzione
 
 
 
 // ================================================================
-// FUNZIONE 3 - MIN_POS()
+// FUNZIONE 3 - MIN_POS() 
 // ================================================================
 
 void min_pos(const char s1[], const char s2[], char r[]) {      // Riceve due stringhe e il vettore risultato
